@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的酷炫主页</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Microsoft YaHei', sans-serif;
+      background: black;
+      color: #0ff;
+      text-align: center;
+    }
+    header {
+      padding: 50px;
+      background: linear-gradient(45deg, #0ff, #f0f, #ff0);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 3em;
+      font-weight: bold;
+      text-shadow: 0 0 10px #0ff;
+    }
+    nav {
+      margin: 20px;
+    }
+    nav a {
+      color: #0ff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1.2em;
+    }
+    nav a:hover {
+      color: #ff0;
+    }
+    section {
+      padding: 50px 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid #0ff;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 600px;
+      box-shadow: 0 0 15px #0ff;
+    }
+    footer {
+      padding: 20px;
+      font-size: 0.9em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>欢迎来到我的酷炫主页</header>
+
+  <nav>
+    关于我
+    作品集
+    联系我
+  </nav>
+
+  <section id="about">
+    <div class="card">
+      <h2>关于我</h2>
+      <p>大家好！我是一个热爱创作和探索的普通人，喜欢设计、旅行、科技和文艺。</p >
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="card">
+      <h2>我的作品</h2>
+      <p>这里可以展示我的照片、插画、项目截图或其他内容。</p >
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card">
+      <h2>联系我</h2>
+      <p>📧 邮箱: example@qq.com</p >
+      <p>📱 微信: <br> 
+        < img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=weixin" alt="微信二维码">
+      </p >
+    </div>
+  </section>
+
+  <footer>© 2025 我的个人主页 | 霓虹酷炫风格</footer>
+</body>
+</html>
